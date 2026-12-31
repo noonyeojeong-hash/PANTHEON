@@ -1,0 +1,248 @@
+{
+  "icons": [
+    {
+      "label": "명계왕관",
+      "path": "icons/hd-icons-01.png"
+    },
+    {
+      "label": "신전톡",
+      "path": "icons/hd-icons-02.png"
+    },
+    {
+      "label": "메시지",
+      "path": "icons/hd-icons-03.png"
+    },
+    {
+      "label": "명부",
+      "path": "icons/hd-icons-04.png"
+    },
+    {
+      "label": "일정",
+      "path": "icons/hd-icons-05.png"
+    },
+    {
+      "label": "수신함",
+      "path": "icons/hd-icons-06.png"
+    },
+    {
+      "label": "트로피",
+      "path": "icons/hd-icons-07.png"
+    },
+    {
+      "label": "가면",
+      "path": "icons/hd-icons-08.png"
+    },
+    {
+      "label": "명계불꽃",
+      "path": "icons/hd-icons-09.png"
+    },
+    {
+      "label": "초대장",
+      "path": "icons/hd-icons-10.png"
+    },
+    {
+      "label": "공지",
+      "path": "icons/hd-icons-11.png"
+    },
+    {
+      "label": "사원증",
+      "path": "icons/hd-icons-12.png"
+    },
+    {
+      "label": "날씨",
+      "path": "icons/hd-icons-13.png"
+    },
+    {
+      "label": "결재",
+      "path": "icons/hd-icons-14.png"
+    },
+    {
+      "label": "석류",
+      "path": "icons/hd-icons-15.png"
+    },
+    {
+      "label": "케르베로스",
+      "path": "icons/hd-icons-16.png"
+    }
+  ],
+  "emotes": [
+    {
+      "label": "무표정",
+      "path": "emotes/hd-emotes-01.png"
+    },
+    {
+      "label": "미소",
+      "path": "emotes/hd-emotes-02.png"
+    },
+    {
+      "label": "부끄러움",
+      "path": "emotes/hd-emotes-03.png"
+    },
+    {
+      "label": "질투",
+      "path": "emotes/hd-emotes-04.png"
+    },
+    {
+      "label": "야근",
+      "path": "emotes/hd-emotes-05.png"
+    },
+    {
+      "label": "당황",
+      "path": "emotes/hd-emotes-06.png"
+    },
+    {
+      "label": "하트",
+      "path": "emotes/hd-emotes-07.png"
+    },
+    {
+      "label": "의심",
+      "path": "emotes/hd-emotes-08.png"
+    },
+    {
+      "label": "잠들기",
+      "path": "emotes/hd-emotes-09.png"
+    },
+    {
+      "label": "답장",
+      "path": "emotes/hd-emotes-10.png"
+    },
+    {
+      "label": "인사",
+      "path": "emotes/hd-emotes-11.png"
+    },
+    {
+      "label": "눈물",
+      "path": "emotes/hd-emotes-12.png"
+    },
+    {
+      "label": "반가워",
+      "path": "emotes/hd-emotes-13.png"
+    },
+    {
+      "label": "경계",
+      "path": "emotes/hd-emotes-14.png"
+    },
+    {
+      "label": "낮잠",
+      "path": "emotes/hd-emotes-15.png"
+    },
+    {
+      "label": "편지",
+      "path": "emotes/hd-emotes-16.png"
+    },
+    {
+      "label": "명부검토",
+      "path": "emotes/hd-emotes-17.png"
+    },
+    {
+      "label": "결재",
+      "path": "emotes/hd-emotes-18.png"
+    },
+    {
+      "label": "기각",
+      "path": "emotes/hd-emotes-19.png"
+    },
+    {
+      "label": "보랏불",
+      "path": "emotes/hd-emotes-20.png"
+    },
+    {
+      "label": "티타임",
+      "path": "emotes/hd-emotes-21.png"
+    },
+    {
+      "label": "석류",
+      "path": "emotes/hd-emotes-22.png"
+    },
+    {
+      "label": "산책",
+      "path": "emotes/hd-emotes-23.png"
+    },
+    {
+      "label": "전력질주",
+      "path": "emotes/hd-emotes-24.png"
+    },
+    {
+      "label": "우편배달",
+      "path": "emotes/hd-emotes-25.png"
+    },
+    {
+      "label": "케르베로스",
+      "path": "emotes/hd-emotes-26.png"
+    },
+    {
+      "label": "그리움",
+      "path": "emotes/hd-emotes-27.png"
+    },
+    {
+      "label": "결혼상상",
+      "path": "emotes/hd-emotes-28.png"
+    }
+  ],
+  "motions": [
+    {
+      "label": "명부검토",
+      "path": "a-hd-ledger.webp"
+    },
+    {
+      "label": "결재",
+      "path": "a-hd-stamp.webp"
+    },
+    {
+      "label": "승인거절",
+      "path": "a-hd-reject.webp"
+    },
+    {
+      "label": "보랏불",
+      "path": "a-hd-flame.webp"
+    },
+    {
+      "label": "티타임",
+      "path": "a-hd-tea.webp"
+    },
+    {
+      "label": "석류",
+      "path": "a-hd-pomegranate.webp"
+    },
+    {
+      "label": "산책",
+      "path": "a-hd-walk.webp"
+    },
+    {
+      "label": "전력질주",
+      "path": "a-hd-drag.webp"
+    },
+    {
+      "label": "우편배달",
+      "path": "a-hd-cerberus.webp"
+    },
+    {
+      "label": "케르베로스",
+      "path": "a-hd-pups.webp"
+    },
+    {
+      "label": "그리움",
+      "path": "a-hd-dream.webp"
+    },
+    {
+      "label": "결혼상상",
+      "path": "a-hd-wedding.webp"
+    },
+    {
+      "label": "도장찍기",
+      "path": "a-hd-seal.webp"
+    },
+    {
+      "label": "운명의가위",
+      "path": "a-hd-thread.webp"
+    },
+    {
+      "label": "스틱스",
+      "path": "a-hd-styx.webp"
+    },
+    {
+      "label": "명계우편",
+      "path": "a-hd-letter.webp"
+    }
+  ]
+}
